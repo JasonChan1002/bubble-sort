@@ -1,5 +1,6 @@
-import random
-nlist=(random.sample(range(1, 101), 10))
+import random, time
+start=time.time()
+nlist=[random.randint(1, 100) for _ in range(500)]
 print (nlist)
 n=len(nlist)-1
 swap=True
@@ -13,3 +14,6 @@ while (swap and n>0):
             swap=True
     n=n-1
 print (nlist)
+end=time.time()
+x=end-start
+print (x)
